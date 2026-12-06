@@ -251,12 +251,22 @@ export const profileData: ProfileData = {
     {
       title: { ko: 'Layer-A 4기 보안 팀장', en: 'Security Team Lead, Layer-A 4th Cohort' },
       company: { ko: 'Layer-A (아주대학교 블록체인 학회)', en: 'Layer-A (Blockchain Society, Ajou University)' },
-      period: { ko: '2025 하반기', en: 'H2 2025' },
+      period: '2025-08 ~ 2026-02',
       description: {
         ko: 'Web3 보안 스터디 팀 커리큘럼 설계·운영 / Ethernaut·Damn Vulnerable DeFi·onlypwner 전 세트 완주 / 주간 보안 사고 사례 분석 병행',
         en: 'Designed and ran the Web3 security study curriculum / full Ethernaut, Damn Vulnerable DeFi and onlypwner sets / weekly security incident case studies',
       },
       tags: ['Web3 Security', 'Audit', 'Study Group Operations'],
+    },
+    {
+      title: { ko: 'Layer-A 학회원', en: 'Member of Layer-A' },
+      company: { ko: 'Layer-A (아주대학교 블록체인 학회)', en: 'Layer-A (Blockchain Society, Ajou University)' },
+      period: '2024-08 ~ 2025-07',
+      description: {
+        ko: '아주대학교 블록체인 학회 Layer-A 학회원으로 활동',
+        en: 'Member of Layer-A, the blockchain society at Ajou University',
+      },
+      tags: ['Blockchain', 'Study Group'],
     },
     {
       title: { ko: '인턴', en: 'Intern' },
@@ -316,8 +326,8 @@ export const profileData: ProfileData = {
       organizer: 'EwhaChain x BNB',
       period: '2025-08',
       description: {
-        ko: '블록체인 제품 아이디어 기획·발표로 해커톤 최우수상 수상',
-        en: 'Excellence Award for a blockchain product idea, planned and pitched',
+        ko: '팀 ChainLab 팀장 / 블록체인 제품 아이디어 기획·발표로 해커톤 최우수상 수상',
+        en: 'Team lead of ChainLab / Excellence Award for a blockchain product idea, planned and pitched',
       },
       tags: ['Hackathon', 'Ideation', 'Blockchain'],
     },
@@ -326,8 +336,8 @@ export const profileData: ProfileData = {
       organizer: 'Monad',
       period: '2025-11',
       description: {
-        ko: 'Monad Blitz 3rd 4위 / 구현 완성도와 아이디어 부문 평가',
-        en: '4th place at Monad Blitz 3rd, recognized for build completeness and the idea behind it',
+        ko: '팀 MonstarX 팀장 / Monad Blitz 3rd 4위 / 구현 완성도와 아이디어 부문 평가',
+        en: 'Team lead of MonstarX / 4th place at Monad Blitz 3rd, recognized for build completeness and the idea behind it',
       },
       tags: ['Monad', 'Competition', 'Prototyping'],
     },
@@ -378,8 +388,8 @@ export const profileData: ProfileData = {
       organizer: { ko: '부산정보산업진흥원·동남권정보보호클러스터', en: 'Busan IT Industry Promotion Agency & Southeast Information Security Cluster' },
       period: '2026-09',
       description: {
-        ko: '해양·항만·위성 OT 시나리오 기반 2일간(2026-09-11 ~ 09-12) 라이브파이어 사이버 방어전 본선 진출 / 4인 방어팀으로 참가',
-        en: 'Cleared qualifiers for a two-day live-fire cyber defense final (2026-09-11 to 09-12) on a maritime, port and satellite OT scenario / competed as part of a four-person defense team',
+        ko: '해양·항만·위성 OT 시나리오 기반 2일간(2026-09-11 ~ 09-12) Live Fire 사이버 방어전 본선 진출 / 4인 방어팀 팀장',
+        en: 'Cleared qualifiers for a two-day live-fire cyber defense final (2026-09-11 to 09-12) on a maritime, port and satellite OT scenario / led a four-person defense team',
       },
       tags: ['Live Fire', 'Blue Team', 'OT Security'],
     },
@@ -414,6 +424,26 @@ export const profileData: ProfileData = {
       },
       tags: ['Hackathon', 'Cloud Migration', 'Security'],
       participation: true,
+    },
+    {
+      title: { ko: 'ACDC 2026 본선 (9위)', en: 'ACDC 2026 Finals (9th place)' },
+      organizer: 'ACDC 2026',
+      period: '2026-12',
+      description: {
+        ko: 'AI 에이전트 보안 대회 / 팀장 / 예선은 LLM 파이프라인의 프롬프트 인젝션 문제, 본선은 에이전트가 불러오는 스킬로 공격하고 에이전트 행동을 감시하는 모니터로 방어하는 라운드제 공방전 / 7라운드에서 팀 모니터가 상대 공격 199건 중 198건 탐지',
+        en: 'AI agent security contest / team lead / qualifiers were prompt-injection challenges on LLM pipelines; the finals were a round-based attack-and-defense game, attacking through a skill the agent loads and defending with a monitor that watches agent actions / in round 7 our monitor caught 198 of 199 opposing attacks',
+      },
+      tags: ['AI Security', 'Prompt Injection', 'Attack-Defense'],
+    },
+    {
+      title: { ko: '버그바운티와 오디트 컨테스트', en: 'Bug Bounties & Audit Contests' },
+      organizer: 'HackenProof · Cantina · Code4rena · Bugcrowd · FSEC',
+      period: '2026-03 ~ 2026-12',
+      description: {
+        ko: 'Cetus High (보상 $3,000) / Zendex Critical / NEAR Protocol 유효 판정 / 금융보안원 FSEC 금융권 버그바운티 포상 / Cantina Revert v4lend 5건 인정 (High 3, Medium 2) / Cantina Morpho Midnight 4건 인정 / Code4rena Chainlink Payment Abstraction V2 Medium (리더보드 11위)',
+        en: 'Cetus High ($3,000 bounty) / Zendex Critical / NEAR Protocol rated valid / FSEC Korean financial-sector bug bounty rewarded / Cantina Revert v4lend 5 accepted (3 High, 2 Medium) / Cantina Morpho Midnight 4 accepted / Code4rena Chainlink Payment Abstraction V2 Medium (rank 11)',
+      },
+      tags: ['Bug Bounty', 'Audit Contest', 'Web3 Security'],
     },
   ],
   projects: [
